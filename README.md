@@ -45,8 +45,8 @@ The order in which you place items in the config file matters.  Here is what det
 //			}
 //			"groupname"								<--	This can either be a steamid for a specific player, or a group name
 //			{										<--	Open the group
-//				"flag"				"z"				<--	This is the flag(s) assoicated with the group.  This field doesn't matter if the group name is a steamid
-//				"tag"				"[admin]"		<--	This is the text for the tag
+//				"flag"			"z" 				<--	This is the flag(s) assoicated with the group.  This field doesn't matter if the group name is a steamid
+//				"tag"			"[admin]"   		<--	This is the text for the tag
 //				"tagcolor"		"O"					<--	This is the color for the tag
 //				"namecolor"		"G"					<--	This is the color for the name
 //				"textcolor"		"T"					<--	This is the color of the text
@@ -57,16 +57,16 @@ The order in which you place items in the config file matters.  Here is what det
 {
 	"STEAM_0:1:16"
 	{
-		"tag"				"[BAILOPAN]"
+		"tag"				"[BAILOPAN] "
 		"tagcolor"			"O"
 	}
 	"VIP"
 	{
 		"flag"				"a"
-		"tag"				"[VIP]"
+		"tag"				"[VIP] "
 		"tagcolor"			"#9EC34FAA"
 		"namecolor"			"#00CCFF"
-		"textcolor"			"#000000AA"
+		"textcolor"			"#FFFFFF"
 	}
 }
 ```
